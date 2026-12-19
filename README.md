@@ -4,7 +4,7 @@
 
 ## 설치
 
-[Releases](https://github.com/Jeon-hy/coloring-releases/releases/latest) 에서 `coloring-1.0.0.apk` 를 받아 설치하세요 (안드로이드 10 이상).
+[Releases](https://github.com/Jeon-hy/coloring-releases/releases/latest) 에서 최신 릴리스의 APK 를 받아 설치하세요 (안드로이드 7.0 이상).
 
 ## 자동 업데이트
 
